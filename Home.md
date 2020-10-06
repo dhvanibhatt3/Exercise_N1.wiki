@@ -10,4 +10,4 @@ Welcome to the Exercise_N1 wiki!
 
 ![](https://github.com/dhvanibhatt3/Exercise_N1/blob/master/Screenshots/https___node-js-express-n1.herokuapp.com_db%20-%20Google%20Chrome%2010_5_2020%2011_34_35%20PM.png)
 
-https://github.com/dhvanibhatt3/Exercise_N1/blob/master/Screenshots/https___node-js-express-n1.herokuapp.com_db%20-%20Google%20Chrome%2010_5_2020%2011_33_55%20PM.png
+![](https://github.com/dhvanibhatt3/Exercise_N1/blob/master/Screenshots/https___node-js-express-n1.herokuapp.com_db%20-%20Google%20Chrome%2010_5_2020%2011_33_55%20PM.png)
